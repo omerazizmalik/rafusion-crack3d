@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Resolution-aware multi-view fusion of crack maps on photogrammetric meshes: code, trained network and crack tracings"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Aziz
+    given-names: Omer
+    affiliation: "Department of Software Engineering, National University of Modern Languages (NUML), Islamabad, Pakistan"
+    orcid: "https://orcid.org/0000-0002-9869-5212"
+  - family-names: Mendes
+    given-names: Nuno
+    affiliation: "ISISE, ARISE, Department of Civil Engineering, University of Minho, Guimarães, Portugal"
+keywords:
+  - crack detection
+  - photogrammetry
+  - multi-view fusion
+  - masonry
+  - post-earthquake inspection

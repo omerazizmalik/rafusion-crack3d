@@ -1,0 +1,15 @@
+{
+  "title": "Resolution-aware multi-view fusion of crack maps on photogrammetric meshes: code, trained network and crack tracings",
+  "upload_type": "software",
+  "description": "Code, trained U-Net (ResNet-18) and hand tracings of 24 photographs for the paper 'Resolution-aware multi-view fusion of deep-learning crack maps on photogrammetric models of earthquake-damaged masonry buildings'. The pipeline segments cracks in every photograph of a photogrammetric survey and fuses the predictions on the mesh, letting a view vote only where it samples the surface within a factor of the finest available resolution. Images, poses and meshes come from the public DADT dataset (doi:10.5281/zenodo.7767478).",
+  "creators": [
+    {"name": "Aziz, Omer", "affiliation": "National University of Modern Languages (NUML), Islamabad", "orcid": "0000-0002-9869-5212"},
+    {"name": "Mendes, Nuno", "affiliation": "ISISE, ARISE, University of Minho"}
+  ],
+  "license": "MIT",
+  "keywords": ["crack detection", "photogrammetry", "multi-view fusion", "masonry", "post-earthquake inspection", "digital twin"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.7767478", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.6769028", "relation": "references", "scheme": "doi"}
+  ]
+}
